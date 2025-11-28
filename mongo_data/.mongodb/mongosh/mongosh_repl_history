@@ -1,0 +1,8 @@
+db.devices.find()
+show collections
+use mqttDB
+show dbs
+db.devices.find()
+show collections
+use mqttDB
+show dbs
