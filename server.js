@@ -98,7 +98,7 @@ io.on('connection', (socket) => {
 app.use(express.static('public'));
 
 // Configuración del servidor MQTT
-const brokerUrl = 'mqtt://192.168.1.10:1883'; // Dirección del broker MQTT con el DNS personalizado
+const brokerUrl = 'mqtt://mosquitto:1883'; // Dirección del broker MQTT con el DNS personalizado
 
 
 
