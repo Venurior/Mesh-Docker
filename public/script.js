@@ -188,7 +188,7 @@ if (document.title.includes('Página Principal')) {
             const userName = prompt("Ingrese el nombre del usuario:");
 
             if (sender && userName) {
-                const topics = [`${newTopicBase}LongFast/${sender}`, `${newTopicBase}IDTtest/${sender}`];
+                const topics = [`${newTopicBase}LongFast/${sender}`, `${newTopicBase}base-lora/${sender}`];
                 topics.forEach(topic => {
                     console.log(`Subscribing to topic: ${topic}`);
                     socket.emit('subscribeTopic', topic, userName);
@@ -204,7 +204,7 @@ if (document.title.includes('Página Principal')) {
             const sender = document.getElementById('removeTopic').value.trim();
 
             if (sender) {
-                const topics = [`${removeTopicBase}LongFast/${sender}`, `${removeTopicBase}IDTtest/${sender}`];
+                const topics = [`${removeTopicBase}LongFast/${sender}`, `${removeTopicBase}base-lora/${sender}`];
                 topics.forEach(topic => {
                     console.log(`Unsubscribing from topic: ${topic}`);
                     socket.emit('unsubscribeTopic', topic);

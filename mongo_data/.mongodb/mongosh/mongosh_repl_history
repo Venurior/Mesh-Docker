@@ -1,3 +1,10 @@
+exit
+docker-compose restart
+db.devices.find()
+db.devices.deleteMany({ topic: /IDTtest/ })
+db.devices.find()
+use mqttDB
+show dbs
 db.devices.find()
 show collections
 use mqttDB
